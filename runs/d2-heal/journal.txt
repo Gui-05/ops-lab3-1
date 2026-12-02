@@ -1,0 +1,126 @@
+Dec 01 20:06:57 1-0002 systemd[1]: lab3-inst-8103.service: A process of this unit has been killed by the OOM killer.
+Dec 01 20:06:57 1-0002 systemd[1]: lab3-inst-8103.service: Main process exited, code=killed, status=9/KILL
+Dec 01 20:06:57 1-0002 systemd[1]: lab3-inst-8103.service: Failed with result 'oom-kill'.
+Dec 01 20:06:57 1-0002 systemd[1]: lab3-inst-8103.service: Consumed 8.381s CPU time, 63.7M memory peak, 0B memory swap peak.
+Dec 01 20:06:57 1-0002 systemd[1]: lab3-inst-8101.service: A process of this unit has been killed by the OOM killer.
+Dec 01 20:06:57 1-0002 systemd[1]: lab3-inst-8101.service: Main process exited, code=killed, status=9/KILL
+Dec 01 20:06:57 1-0002 systemd[1]: lab3-inst-8101.service: Failed with result 'oom-kill'.
+Dec 01 20:06:57 1-0002 systemd[1]: lab3-inst-8101.service: Consumed 8.422s CPU time, 63.6M memory peak, 0B memory swap peak.
+Dec 01 20:06:58 1-0002 systemd[1]: lab3-inst-8102.service: A process of this unit has been killed by the OOM killer.
+Dec 01 20:06:58 1-0002 systemd[1]: lab3-inst-8102.service: Main process exited, code=killed, status=9/KILL
+Dec 01 20:06:58 1-0002 systemd[1]: lab3-inst-8102.service: Failed with result 'oom-kill'.
+Dec 01 20:06:58 1-0002 systemd[1]: lab3-inst-8102.service: Consumed 8.415s CPU time, 63.6M memory peak, 0B memory swap peak.
+Dec 01 20:07:00 1-0002 systemd[1]: lab3-inst-8103.service: Scheduled restart job, restart counter is at 1.
+Dec 01 20:07:00 1-0002 systemd[1]: lab3-inst-8102.service: Scheduled restart job, restart counter is at 1.
+Dec 01 20:07:00 1-0002 systemd[1]: lab3-inst-8101.service: Scheduled restart job, restart counter is at 1.
+Dec 01 20:07:00 1-0002 systemd[1]: Started lab3-inst-8101.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8101 -data /root/lab3/data/inst-8101 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Dec 01 20:07:00 1-0002 systemd[1]: Started lab3-inst-8102.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8102 -data /root/lab3/data/inst-8102 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Dec 01 20:07:00 1-0002 systemd[1]: Started lab3-inst-8103.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8103 -data /root/lab3/data/inst-8103 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Dec 01 20:07:00 1-0002 enrolld[958832]: 2026/12/01 20:07:00 enrolld v1 监听 127.0.0.1:8101；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8101.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Dec 01 20:07:00 1-0002 enrolld[958834]: 2026/12/01 20:07:00 enrolld v1 监听 127.0.0.1:8103；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8103.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Dec 01 20:07:00 1-0002 enrolld[958833]: 2026/12/01 20:07:00 enrolld v1 监听 127.0.0.1:8102；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8102.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Dec 01 20:08:13 1-0002 systemd[1]: lab3-inst-8102.service: A process of this unit has been killed by the OOM killer.
+Dec 01 20:08:13 1-0002 systemd[1]: lab3-inst-8102.service: Main process exited, code=killed, status=9/KILL
+Dec 01 20:08:13 1-0002 systemd[1]: lab3-inst-8102.service: Failed with result 'oom-kill'.
+Dec 01 20:08:13 1-0002 systemd[1]: lab3-inst-8102.service: Consumed 8.202s CPU time, 63.9M memory peak, 0B memory swap peak.
+Dec 01 20:08:13 1-0002 systemd[1]: lab3-inst-8101.service: A process of this unit has been killed by the OOM killer.
+Dec 01 20:08:13 1-0002 systemd[1]: lab3-inst-8101.service: Main process exited, code=killed, status=9/KILL
+Dec 01 20:08:13 1-0002 systemd[1]: lab3-inst-8101.service: Failed with result 'oom-kill'.
+Dec 01 20:08:13 1-0002 systemd[1]: lab3-inst-8101.service: Consumed 8.209s CPU time, 63.9M memory peak, 0B memory swap peak.
+Dec 01 20:08:13 1-0002 systemd[1]: lab3-inst-8103.service: A process of this unit has been killed by the OOM killer.
+Dec 01 20:08:13 1-0002 systemd[1]: lab3-inst-8103.service: Main process exited, code=killed, status=9/KILL
+Dec 01 20:08:13 1-0002 systemd[1]: lab3-inst-8103.service: Failed with result 'oom-kill'.
+Dec 01 20:08:13 1-0002 systemd[1]: lab3-inst-8103.service: Consumed 8.215s CPU time, 63.8M memory peak, 0B memory swap peak.
+Dec 01 20:08:15 1-0002 systemd[1]: lab3-inst-8102.service: Scheduled restart job, restart counter is at 2.
+Dec 01 20:08:15 1-0002 systemd[1]: lab3-inst-8101.service: Scheduled restart job, restart counter is at 2.
+Dec 01 20:08:15 1-0002 systemd[1]: Started lab3-inst-8101.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8101 -data /root/lab3/data/inst-8101 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Dec 01 20:08:15 1-0002 systemd[1]: Started lab3-inst-8102.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8102 -data /root/lab3/data/inst-8102 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Dec 01 20:08:15 1-0002 systemd[1]: lab3-inst-8103.service: Scheduled restart job, restart counter is at 2.
+Dec 01 20:08:15 1-0002 systemd[1]: Started lab3-inst-8103.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8103 -data /root/lab3/data/inst-8103 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Dec 01 20:08:15 1-0002 enrolld[959475]: 2026/12/01 20:08:15 enrolld v1 监听 127.0.0.1:8101；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8101.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Dec 01 20:08:15 1-0002 enrolld[959476]: 2026/12/01 20:08:15 enrolld v1 监听 127.0.0.1:8102；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8102.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Dec 01 20:08:15 1-0002 enrolld[959479]: 2026/12/01 20:08:15 enrolld v1 监听 127.0.0.1:8103；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8103.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Dec 01 20:09:30 1-0002 systemd[1]: lab3-inst-8101.service: A process of this unit has been killed by the OOM killer.
+Dec 01 20:09:30 1-0002 systemd[1]: lab3-inst-8101.service: Main process exited, code=killed, status=9/KILL
+Dec 01 20:09:30 1-0002 systemd[1]: lab3-inst-8101.service: Failed with result 'oom-kill'.
+Dec 01 20:09:30 1-0002 systemd[1]: lab3-inst-8101.service: Consumed 8.208s CPU time, 63.8M memory peak, 0B memory swap peak.
+Dec 01 20:09:30 1-0002 systemd[1]: lab3-inst-8102.service: A process of this unit has been killed by the OOM killer.
+Dec 01 20:09:30 1-0002 systemd[1]: lab3-inst-8102.service: Main process exited, code=killed, status=9/KILL
+Dec 01 20:09:30 1-0002 systemd[1]: lab3-inst-8102.service: Failed with result 'oom-kill'.
+Dec 01 20:09:30 1-0002 systemd[1]: lab3-inst-8102.service: Consumed 8.225s CPU time, 63.8M memory peak, 0B memory swap peak.
+Dec 01 20:09:30 1-0002 systemd[1]: lab3-inst-8103.service: A process of this unit has been killed by the OOM killer.
+Dec 01 20:09:30 1-0002 systemd[1]: lab3-inst-8103.service: Main process exited, code=killed, status=9/KILL
+Dec 01 20:09:30 1-0002 systemd[1]: lab3-inst-8103.service: Failed with result 'oom-kill'.
+Dec 01 20:09:30 1-0002 systemd[1]: lab3-inst-8103.service: Consumed 8.234s CPU time, 63.6M memory peak, 0B memory swap peak.
+Dec 01 20:09:32 1-0002 systemd[1]: lab3-inst-8101.service: Scheduled restart job, restart counter is at 3.
+Dec 01 20:09:32 1-0002 systemd[1]: Started lab3-inst-8101.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8101 -data /root/lab3/data/inst-8101 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Dec 01 20:09:32 1-0002 enrolld[960163]: 2026/12/01 20:09:32 enrolld v1 监听 127.0.0.1:8101；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8101.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Dec 01 20:09:32 1-0002 systemd[1]: lab3-inst-8102.service: Scheduled restart job, restart counter is at 3.
+Dec 01 20:09:32 1-0002 systemd[1]: Started lab3-inst-8102.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8102 -data /root/lab3/data/inst-8102 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Dec 01 20:09:32 1-0002 enrolld[960171]: 2026/12/01 20:09:32 enrolld v1 监听 127.0.0.1:8102；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8102.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Dec 01 20:09:33 1-0002 systemd[1]: lab3-inst-8103.service: Scheduled restart job, restart counter is at 3.
+Dec 01 20:09:33 1-0002 systemd[1]: Started lab3-inst-8103.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8103 -data /root/lab3/data/inst-8103 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Dec 01 20:09:33 1-0002 enrolld[960177]: 2026/12/01 20:09:33 enrolld v1 监听 127.0.0.1:8103；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8103.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Dec 01 20:10:47 1-0002 systemd[1]: lab3-inst-8101.service: A process of this unit has been killed by the OOM killer.
+Dec 01 20:10:47 1-0002 systemd[1]: lab3-inst-8101.service: Main process exited, code=killed, status=9/KILL
+Dec 01 20:10:47 1-0002 systemd[1]: lab3-inst-8101.service: Failed with result 'oom-kill'.
+Dec 01 20:10:47 1-0002 systemd[1]: lab3-inst-8101.service: Consumed 8.234s CPU time, 63.8M memory peak, 0B memory swap peak.
+Dec 01 20:10:47 1-0002 systemd[1]: lab3-inst-8102.service: A process of this unit has been killed by the OOM killer.
+Dec 01 20:10:47 1-0002 systemd[1]: lab3-inst-8102.service: Main process exited, code=killed, status=9/KILL
+Dec 01 20:10:47 1-0002 systemd[1]: lab3-inst-8102.service: Failed with result 'oom-kill'.
+Dec 01 20:10:47 1-0002 systemd[1]: lab3-inst-8102.service: Consumed 8.253s CPU time, 63.8M memory peak, 0B memory swap peak.
+Dec 01 20:10:47 1-0002 systemd[1]: lab3-inst-8103.service: A process of this unit has been killed by the OOM killer.
+Dec 01 20:10:47 1-0002 systemd[1]: lab3-inst-8103.service: Main process exited, code=killed, status=9/KILL
+Dec 01 20:10:47 1-0002 systemd[1]: lab3-inst-8103.service: Failed with result 'oom-kill'.
+Dec 01 20:10:47 1-0002 systemd[1]: lab3-inst-8103.service: Consumed 8.246s CPU time, 63.5M memory peak, 0B memory swap peak.
+Dec 01 20:10:49 1-0002 systemd[1]: lab3-inst-8101.service: Scheduled restart job, restart counter is at 4.
+Dec 01 20:10:49 1-0002 systemd[1]: Started lab3-inst-8101.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8101 -data /root/lab3/data/inst-8101 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Dec 01 20:10:49 1-0002 enrolld[960864]: 2026/12/01 20:10:49 enrolld v1 监听 127.0.0.1:8101；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8101.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Dec 01 20:10:50 1-0002 systemd[1]: lab3-inst-8102.service: Scheduled restart job, restart counter is at 4.
+Dec 01 20:10:50 1-0002 systemd[1]: lab3-inst-8103.service: Scheduled restart job, restart counter is at 4.
+Dec 01 20:10:50 1-0002 systemd[1]: Started lab3-inst-8102.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8102 -data /root/lab3/data/inst-8102 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Dec 01 20:10:50 1-0002 systemd[1]: Started lab3-inst-8103.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8103 -data /root/lab3/data/inst-8103 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Dec 01 20:10:50 1-0002 enrolld[960870]: 2026/12/01 20:10:50 enrolld v1 监听 127.0.0.1:8102；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8102.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Dec 01 20:10:50 1-0002 enrolld[960871]: 2026/12/01 20:10:50 enrolld v1 监听 127.0.0.1:8103；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8103.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Dec 01 20:12:04 1-0002 systemd[1]: lab3-inst-8101.service: A process of this unit has been killed by the OOM killer.
+Dec 01 20:12:05 1-0002 systemd[1]: lab3-inst-8101.service: Main process exited, code=killed, status=9/KILL
+Dec 01 20:12:05 1-0002 systemd[1]: lab3-inst-8101.service: Failed with result 'oom-kill'.
+Dec 01 20:12:05 1-0002 systemd[1]: lab3-inst-8101.service: Consumed 8.230s CPU time, 63.8M memory peak, 0B memory swap peak.
+Dec 01 20:12:05 1-0002 systemd[1]: lab3-inst-8102.service: A process of this unit has been killed by the OOM killer.
+Dec 01 20:12:05 1-0002 systemd[1]: lab3-inst-8102.service: Main process exited, code=killed, status=9/KILL
+Dec 01 20:12:05 1-0002 systemd[1]: lab3-inst-8102.service: Failed with result 'oom-kill'.
+Dec 01 20:12:05 1-0002 systemd[1]: lab3-inst-8102.service: Consumed 8.205s CPU time, 63.9M memory peak, 0B memory swap peak.
+Dec 01 20:12:05 1-0002 systemd[1]: lab3-inst-8103.service: A process of this unit has been killed by the OOM killer.
+Dec 01 20:12:05 1-0002 systemd[1]: lab3-inst-8103.service: Main process exited, code=killed, status=9/KILL
+Dec 01 20:12:05 1-0002 systemd[1]: lab3-inst-8103.service: Failed with result 'oom-kill'.
+Dec 01 20:12:05 1-0002 systemd[1]: lab3-inst-8103.service: Consumed 8.236s CPU time, 63.9M memory peak, 0B memory swap peak.
+Dec 01 20:12:07 1-0002 systemd[1]: lab3-inst-8101.service: Scheduled restart job, restart counter is at 5.
+Dec 01 20:12:07 1-0002 systemd[1]: Started lab3-inst-8101.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8101 -data /root/lab3/data/inst-8101 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Dec 01 20:12:07 1-0002 enrolld[961507]: 2026/12/01 20:12:07 enrolld v1 监听 127.0.0.1:8101；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8101.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Dec 01 20:12:07 1-0002 systemd[1]: lab3-inst-8102.service: Scheduled restart job, restart counter is at 5.
+Dec 01 20:12:07 1-0002 systemd[1]: Started lab3-inst-8102.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8102 -data /root/lab3/data/inst-8102 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Dec 01 20:12:07 1-0002 enrolld[961515]: 2026/12/01 20:12:07 enrolld v1 监听 127.0.0.1:8102；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8102.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Dec 01 20:12:07 1-0002 systemd[1]: lab3-inst-8103.service: Scheduled restart job, restart counter is at 5.
+Dec 01 20:12:07 1-0002 systemd[1]: Started lab3-inst-8103.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8103 -data /root/lab3/data/inst-8103 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Dec 01 20:12:07 1-0002 enrolld[961521]: 2026/12/01 20:12:07 enrolld v1 监听 127.0.0.1:8103；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8103.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Dec 01 20:13:17 1-0002 systemd[1]: lab3-inst-8101.service: A process of this unit has been killed by the OOM killer.
+Dec 01 20:13:17 1-0002 systemd[1]: lab3-inst-8101.service: Main process exited, code=killed, status=9/KILL
+Dec 01 20:13:17 1-0002 systemd[1]: lab3-inst-8101.service: Failed with result 'oom-kill'.
+Dec 01 20:13:17 1-0002 systemd[1]: lab3-inst-8101.service: Consumed 7.975s CPU time, 63.9M memory peak, 0B memory swap peak.
+Dec 01 20:13:19 1-0002 systemd[1]: lab3-inst-8101.service: Scheduled restart job, restart counter is at 6.
+Dec 01 20:13:19 1-0002 systemd[1]: Started lab3-inst-8101.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8101 -data /root/lab3/data/inst-8101 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Dec 01 20:13:19 1-0002 enrolld[962149]: 2026/12/01 20:13:19 enrolld v1 监听 127.0.0.1:8101；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8101.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Dec 01 20:13:21 1-0002 systemd[1]: lab3-inst-8102.service: A process of this unit has been killed by the OOM killer.
+Dec 01 20:13:21 1-0002 systemd[1]: lab3-inst-8102.service: Main process exited, code=killed, status=9/KILL
+Dec 01 20:13:21 1-0002 systemd[1]: lab3-inst-8102.service: Failed with result 'oom-kill'.
+Dec 01 20:13:21 1-0002 systemd[1]: lab3-inst-8102.service: Consumed 8.206s CPU time, 63.6M memory peak, 0B memory swap peak.
+Dec 01 20:13:21 1-0002 systemd[1]: lab3-inst-8103.service: A process of this unit has been killed by the OOM killer.
+Dec 01 20:13:21 1-0002 systemd[1]: lab3-inst-8103.service: Main process exited, code=killed, status=9/KILL
+Dec 01 20:13:21 1-0002 systemd[1]: lab3-inst-8103.service: Failed with result 'oom-kill'.
+Dec 01 20:13:21 1-0002 systemd[1]: lab3-inst-8103.service: Consumed 8.266s CPU time, 63.3M memory peak, 0B memory swap peak.
+Dec 01 20:13:23 1-0002 systemd[1]: lab3-inst-8102.service: Scheduled restart job, restart counter is at 6.
+Dec 01 20:13:23 1-0002 systemd[1]: Started lab3-inst-8102.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8102 -data /root/lab3/data/inst-8102 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Dec 01 20:13:23 1-0002 enrolld[962216]: 2026/12/01 20:13:23 enrolld v1 监听 127.0.0.1:8102；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8102.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Dec 01 20:13:24 1-0002 systemd[1]: lab3-inst-8103.service: Scheduled restart job, restart counter is at 6.
+Dec 01 20:13:24 1-0002 systemd[1]: Started lab3-inst-8103.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8103 -data /root/lab3/data/inst-8103 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Dec 01 20:13:24 1-0002 enrolld[962223]: 2026/12/01 20:13:24 enrolld v1 监听 127.0.0.1:8103；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8103.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each

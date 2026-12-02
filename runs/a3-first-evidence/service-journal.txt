@@ -1,0 +1,21 @@
+Dec 01 17:35:23 1-0002 systemd[1]: Started lab3-a.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8081 -data /root/lab3/data/a -work 2000000.
+Dec 01 17:35:23 1-0002 enrolld[915679]: 2026/12/01 17:35:23 enrolld v1 监听 127.0.0.1:8081；GOMAXPROCS=2；cgroup /sys/fs/cgroup/system.slice/lab3-a.service；预热 0s；读：work=2000000、pool=32、db-ms=2；写：sync=each
+Dec 01 18:24:19 1-0002 enrolld[915679]: 2026/12/01 18:24:19 收到停止信号：/readyz 改为 503，2s 后停止接收新请求
+Dec 01 18:24:19 1-0002 systemd[1]: Stopping lab3-a.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8081 -data /root/lab3/data/a -work 2000000...
+Dec 01 18:24:21 1-0002 enrolld[915679]: 2026/12/01 18:24:21 已停止
+Dec 01 18:24:21 1-0002 systemd[1]: lab3-a.service: Deactivated successfully.
+Dec 01 18:24:21 1-0002 systemd[1]: Stopped lab3-a.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8081 -data /root/lab3/data/a -work 2000000.
+Dec 01 18:24:21 1-0002 systemd[1]: lab3-a.service: Consumed 1min 16.097s CPU time.
+Dec 01 18:24:29 1-0002 systemd[1]: Started lab3-a.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8081 -data /root/lab3/data/a -work 2000000.
+Dec 01 18:24:29 1-0002 enrolld[927211]: 2026/12/01 18:24:29 enrolld v1 监听 127.0.0.1:8081；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-a.service；预热 0s；读：work=2000000、pool=32、db-ms=2；写：sync=each
+Dec 01 18:31:34 1-0002 systemd[1]: Stopping lab3-a.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8081 -data /root/lab3/data/a -work 2000000...
+Dec 01 18:31:34 1-0002 enrolld[927211]: 2026/12/01 18:31:34 收到停止信号：/readyz 改为 503，2s 后停止接收新请求
+Dec 01 18:31:36 1-0002 enrolld[927211]: 2026/12/01 18:31:36 已停止
+Dec 01 18:31:36 1-0002 systemd[1]: lab3-a.service: Deactivated successfully.
+Dec 01 18:31:36 1-0002 systemd[1]: Stopped lab3-a.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8081 -data /root/lab3/data/a -work 2000000.
+Dec 01 18:31:36 1-0002 systemd[1]: lab3-a.service: Consumed 15.928s CPU time.
+Dec 01 18:32:25 1-0002 systemd[1]: Started lab3-a.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8081 -data /root/lab3/data/a.
+Dec 01 18:32:25 1-0002 enrolld[929111]: 2026/12/01 18:32:25 enrolld v1 监听 127.0.0.1:8081；GOMAXPROCS=2；cgroup /sys/fs/cgroup/system.slice/lab3-a.service；预热 0s；读：work=200000、pool=32、db-ms=2；写：sync=each
+Dec 01 18:33:40 1-0002 systemd[1]: lab3-a.service: A process of this unit has been killed by the OOM killer.
+Dec 01 18:33:40 1-0002 systemd[1]: lab3-a.service: Main process exited, code=killed, status=9/KILL
+Dec 01 18:33:40 1-0002 systemd[1]: lab3-a.service: Failed with result 'oom-kill'.

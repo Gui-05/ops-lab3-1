@@ -1,0 +1,4 @@
+step,target_rps,svc_cpu_busy,all_cpu_busy,cpu_steal,cpu_iowait,procs_running_avg,cpu_psi_some,mem_available_min_mb,swap_in_per_s,disk_w_per_s,disk_wkb_per_s,disk_w_await_ms,disk_f_per_s,disk_f_await_ms,disk_aqu_sz,disk_util
+1,10,0.0525,0.0525,0,0.0005,2.33333,0.0185683,1853.7,0,1.2,11.2,0.5,0.4,0,0.0006,0.0003
+2,20,0.049,0.049,0,0,1.66667,0.0139609,1836.87,0,3.5,34.4,0.542857,1,0,0.0018,0.0007
+3,30,0.046,0.046,0,0,1.66667,0.0142356,1833.91,0,1,12,0.4,0.4,0,0.0005,0.0002
